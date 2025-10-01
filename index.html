@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>single page application</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" onclick="back()">Home</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#" onclick="main()">Random Card</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="details()">Card Details</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="back()">Back</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="row mt-2 d-flex align-items-center">
+            <div class="col-12 col-lg-3 getElementById" id="card">
+                <div class="card__container bg-dark">
+                    <div class="card__title">
+                        <h3 class="text-white text-center" id="card__title--text">pokemon</h3>
+                    </div>
+                    <div class="card__image--container">
+                        <img src="" alt="" id="card__image">
+                    </div>
+                    <!-- <div class="card__status text-white">
+                        <p>Type: <span id="pokemon__type"></span></p>
+                        <p>weight: <span id="pokemon__weight"></span></p>
+                        <p>Height: <span id="pokemon__height"></span></p>
+                    </div> -->
+                    <div class="card__refresh d-grid gap-2 mt-1">
+                        <button class="btn btn-outline-warning" onclick="main()">Generate</button>
+                        <button class="btn btn-outline-success" onclick="details()">Details</button>
+                    </div>
+                </div>
+            </div>
+        <!-- </div> -->
+        <!-- <div class="row"> -->
+            <div class="col-12 col-lg-6">
+                <div class="bg-dark" id="stat__container">
+                    <div class="stat__title row p-1">
+                        <h2 class="text-white stat__title--text col-8 col-lg-6"> Name: <span id="pokemon__name"></span> </h2>
+                        <h2 class="col-4 col-lg-4 offset-lg-2 text-white"> HP: <span id="pokemon__Hp"></span> </h2>
+                    </div>
+                    <div class="stats row p-1 d-flex align-items-center">
+                        <div class="col-12 col-lg-6 stats__image--container"><img src="" id="stats__image" alt=""></div>
+                        <div class="col-12 col-lg-6 stats__completebg-dark" data-bs-theme="dark">
+
+                            <style>
+                                /* CSS to ensure all labels have a minimum consistent width */
+                                .stat-label {
+                                    min-width: 120px;
+                                    /* Adjust this value if 'Base Defense' is still too long */
+                                }
+                            </style>
+
+                            <ul class="list-group list-group-horizontal mb-1 mt-1">
+                                <li class="list-group-item list-group-item-danger stat-label">ID</li>
+                                <li class="list-group-item list-group-item-danger flex-fill" id="pokemon__id"></li>
+                            </ul>
+
+                            <ul class="list-group list-group-horizontal mb-1">
+                                <li class="list-group-item list-group-item-success stat-label">Type</li>
+                                <li class="list-group-item list-group-item-success flex-fill" id="pokemon__type"></li>
+                            </ul>
+
+                            <ul class="list-group list-group-horizontal mb-1">
+                                <li class="list-group-item list-group-item-primary stat-label">Weight</li>
+                                <li class="list-group-item list-group-item-primary flex-fill" id="pokemon__weight"></li>
+                            </ul>
+
+                            <ul class="list-group list-group-horizontal mb-1">
+                                <li class="list-group-item list-group-item-secondary stat-label">Height</li>
+                                <li class="list-group-item list-group-item-secondary flex-fill" id="pokemon__height">
+                                </li>
+                            </ul>
+
+                            <ul class="list-group list-group-horizontal mb-1">
+                                <li class="list-group-item list-group-item-warning stat-label">Base Attack</li>
+                                <li class="list-group-item list-group-item-warning flex-fill" id="pokemon__base-attack">
+                                </li>
+                            </ul>
+
+                            <ul class="list-group list-group-horizontal mb-1">
+                                <li class="list-group-item list-group-item-info stat-label">Defense</li>
+                                <li class="list-group-item list-group-item-info flex-fill" id="pokemon__base-defence">
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> kkk
+    </div>
+    <script src="./scripts/script.js"></script>
+</body>
+
+</html>
